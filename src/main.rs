@@ -13,5 +13,5 @@ fn main() -> plugin_toolkit::anyhow::Result<()> {
     Plugin::named("whisper-ai")
         .version(env!("CARGO_PKG_VERSION"))
         .service(WhisperAiBackend::new("whisper-ai"))
-        .serve(&plugin_toolkit::tool_registry::INVENTORY_DISPATCHER)
+        .serve()
 }
